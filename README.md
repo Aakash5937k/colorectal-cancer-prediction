@@ -1,5 +1,0 @@
-venv/
-logs/
-MLOPS_PROJECT.egg-info/
-__pycache__
-notebook/model.pkl
